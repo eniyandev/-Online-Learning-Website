@@ -1,0 +1,311 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #f0f3f9;
+    gap: 20px;
+}
+
+.logo img{
+    height: 50px;
+}
+
+.menu{
+    display: flex;
+    gap: 20px;
+}
+
+.menu a{
+    color: #0f0f10;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.menu a:hover{
+    color: #190af1e2;
+}
+
+.login{
+    display: flex;
+    gap: 10px;  
+}
+
+.login button{
+    padding: 5px 10px;
+    border: none;
+    background-color: #070006;
+    color: #eee5e5;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.login button:hover{
+    background-color: #1346ec;
+}
+.hero-image img {
+    background-color: #f4f0ff;
+    padding: 35px 15px;
+    border-radius: 10px;
+    border: 1px solid #e5dcff;
+    transition: 0.3s;
+}
+
+
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 50px;
+    background-color: #f4f0ff;
+    gap: 40px;
+}
+
+.hero-content {
+    width: 50%;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #25213b;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-content button {
+    background-color: #0f0f10;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero-content button:hover {
+    background-color: #1c47d5;
+}
+
+.hero-image {
+    width: 50%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+.hero-image:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+
+.categories {
+    padding: 60px 50px;
+    text-align: center;
+    background-color: white;
+}
+
+.categories h2 {
+    font-size: 32px;
+    color: #25213b;
+    margin-bottom: 12px;
+}
+
+.category-description {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card {
+    background-color: #f4f0ff;
+    padding: 35px 15px;
+    border-radius: 10px;
+    border: 1px solid #e5dcff;
+    transition: 0.3s;
+}
+
+.category-card h3 {
+    color: #2116f4;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.category-card p {
+    color: #555;
+    font-size: 14px;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.category-container {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.categories {
+    padding: 40px 20px;
+}
+
+
+/* POPULAR COURSES */
+
+.courses {
+    padding: 60px 50px;
+    background-color: #f9f8ff;
+    text-align: center;
+}
+
+.courses h2 {
+    font-size: 32px;
+    color: #25213b;
+    margin-bottom: 12px;
+}
+
+.course-description {
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.course-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.course-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.course-info {
+    padding: 18px;
+}
+
+.course-info h3 {
+    font-size: 19px;
+    color: #25213b;
+    margin-bottom: 10px;
+}
+
+.course-info p {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.course-info .rating {
+    color: #e6a500;
+    font-weight: bold;
+}
+
+.course-info h4 {
+    color: #6c3ce9;
+    font-size: 20px;
+}
+ course-container {
+    grid-template-columns: repeat(4, 1fr);
+}
+.course-container {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.courses {
+    padding: 40px 20px;
+}
+
+/* FOOTER SECTION */
+
+.footer {
+    background-color: #efeff1;
+    color: rgb(15, 15, 15);
+    padding: 50px 50px 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.footer-about h2 {
+    color: #121111;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.footer-container h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.footer-container p {
+    color: #111111;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.footer-container a {
+    display: block;
+    color: #101010;
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.footer-container a:hover {
+    color: #1346ec;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #0c0c0c;
+    margin-top: 35px;
+    padding-top: 20px;
+}
+
+.footer-bottom p {
+    color: #0f0e0e;
+    font-size: 14px;
+}
+
